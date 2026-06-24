@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SAT Vocabulary Reading · Read_2</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">SAT Vocabulary Reading · Read_2</p>
+      <h1>The Artisan's Unusual Adventure</h1>
+      <p class="subtitle">SAT 高频词短文阅读 · 冒险故事主题</p>
+      <div class="audio-panel">
+        <div class="audio-row">
+          <button id="playPassage" class="primary-btn">▶ 朗读全文</button>
+          <button id="pausePassage" class="secondary-btn">⏸ 暂停</button>
+          <button id="resumePassage" class="secondary-btn">▶ 继续</button>
+          <button id="stopPassage" class="secondary-btn">■ 停止</button>
+        </div>
+        <div class="audio-row controls">
+          <label for="voiceSelect">声音 Voice</label>
+          <select id="voiceSelect"></select>
+          <label for="rateRange">语速</label>
+          <input type="range" id="rateRange" min="0.75" max="1.1" step="0.05" value="0.9" />
+          <span id="rateValue">0.90x</span>
+        </div>
+        <p class="audio-note">网页会优先播放 <strong>read2.mp3</strong> 真人/AI自然音频；没有音频时，自动选择浏览器中最自然的英文人声。</p>
+        <audio id="realAudio" preload="auto">
+          <source src="read2.mp3" type="audio/mpeg" />
+        </audio>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card passage-card">
+      <div class="section-title">
+        <span class="number">01</span>
+        <h2>Reading Passage 短文阅读</h2>
+      </div>
+      <article id="passageText" class="passage">
+        <p>An <strong>artisan</strong> named Leo lived in a small village. He was known for creating beautiful wooden sculptures. One day, he wanted to <strong>ascertain</strong> whether a mysterious cave near the mountains really contained hidden treasure.</p>
+        <p>Unlike an <strong>ascetic</strong> monk who cared little about worldly things, Leo dreamed of adventure. He did not <strong>ascribe</strong> every strange event to magic, but he was curious enough to investigate.</p>
+        <p>As Leo approached the cave, he heard some villagers casting <strong>aspersions</strong> on the place. They claimed that anyone who entered would disappear forever. Still, Leo continued because he <strong>aspired</strong> to discover the truth.</p>
+        <p>Inside the cave, he was suddenly <strong>assailed</strong> by hundreds of bats. After recovering from the shock, he carefully <strong>assessed</strong> the situation. Through <strong>assiduous</strong> effort, he found an ancient map hidden behind a rock.</p>
+        <p>The discovery helped <strong>assuage</strong> his fears. Using his <strong>astute</strong> observation skills, he followed the map to a hidden chamber. There he found not gold, but an old <strong>asylum</strong> built centuries ago for travelers seeking shelter.</p>
+        <p>Leo realized that the villagers' fears were greatly exaggerated. To <strong>atone</strong> for spreading rumors himself when he was younger, he decided to tell everyone the truth.</p>
+        <p>Years later, his courage helped him <strong>attain</strong> great respect in the village. People often <strong>attributed</strong> his success to luck, but his friends knew it came from hard work and determination.</p>
+        <p>His story was certainly not <strong>atypical</strong> of heroes, but his <strong>audacious</strong> decision to enter the cave inspired many young people. Soon, his tale became a popular <strong>ballad</strong> sung throughout the region.</p>
+        <p>The villagers learned an important lesson: fear and ignorance can be the <strong>bane</strong> of wisdom, but curiosity and courage can lead to remarkable discoveries.</p>
+      </article>
+    </section>
+
+    <section class="card">
+      <div class="section-title"><span class="number">02</span><h2>中文理解 Translation</h2></div>
+      <p>一位名叫 Leo 的手工艺人住在一个小村庄里。他因制作精美的木雕而闻名。一天，他想弄清楚山边一个神秘洞穴里是否真的藏有宝藏。</p>
+      <p>Leo 不像一位苦行僧那样不关心世俗之物，他渴望冒险。他并不会把每一件奇怪的事情都归因于魔法，但他足够好奇，愿意去调查真相。</p>
+      <p>当 Leo 走近洞穴时，他听到一些村民在诋毁这个地方。他们声称任何进去的人都会永远消失。尽管如此，Leo 还是继续前进，因为他渴望发现真相。</p>
+      <p>在洞穴里，他突然遭到数百只蝙蝠的袭击。恢复镇定后，他仔细评估了形势。经过勤勉努力，他在一块岩石后面发现了一张古老的地图。</p>
+      <p>这个发现缓解了他的恐惧。凭借敏锐的观察力，他按照地图来到一个隐藏的房间。那里没有黄金，而是一座几个世纪前为旅行者提供庇护的旧避难所。</p>
+      <p>Leo 意识到村民们的恐惧被大大夸大了。为了弥补自己年轻时也曾传播谣言的过错，他决定告诉大家真相。</p>
+      <p>多年后，他的勇气让他在村庄里赢得了极大的尊敬。人们常常把他的成功归因于运气，但他的朋友知道，这来自努力和决心。</p>
+      <p>他的故事当然并非不像英雄故事；但他大胆进入洞穴的决定激励了许多年轻人。不久，他的故事成为一首在当地广为传唱的民谣。</p>
+      <p>村民们学到了一个重要教训：恐惧和无知可能成为智慧的祸根，但好奇心和勇气能带来非凡的发现。</p>
+    </section>
+
+    <section class="card highlight-card">
+      <div class="section-title"><span class="number">03</span><h2>主旨句 Main Idea Sentence</h2></div>
+      <p class="main-idea"><strong>The villagers learned an important lesson: fear and ignorance can be the bane of wisdom, but curiosity and courage can lead to remarkable discoveries.</strong></p>
+      <p class="teacher-note">这句话概括了全文的核心：Leo 没有被谣言和恐惧阻止，而是用好奇心、勇气和努力发现真相。</p>
+    </section>
+
+    <section class="card">
+      <div class="section-title"><span class="number">04</span><h2>Key Vocabulary 高频词讲解</h2></div>
+      <div class="vocab-grid" id="vocabGrid"></div>
+    </section>
+
+    <section class="card">
+      <div class="section-title"><span class="number">05</span><h2>Reading Comprehension 理解题</h2></div>
+      <ol class="questions">
+        <li>Why did Leo want to enter the cave?</li>
+        <li>What did the villagers believe about the cave?</li>
+        <li>What happened to Leo inside the cave?</li>
+        <li>What did Leo actually find in the hidden chamber?</li>
+        <li>What lesson does the story mainly teach?</li>
+      </ol>
+    </section>
+
+    <section class="card">
+      <div class="section-title"><span class="number">06</span><h2>Vocabulary Practice 词汇练习</h2></div>
+      <p>Choose the best vocabulary word to complete each sentence.</p>
+      <ol class="questions">
+        <li>The detective tried to ________ the truth behind the strange event.</li>
+        <li>The students worked with ________ effort to finish the project.</li>
+        <li>The teacher's calm words helped ________ the child's fear.</li>
+        <li>The brave explorer made an ________ decision to cross the dangerous river.</li>
+        <li>Many people ________ her success to luck, but she knew it came from hard work.</li>
+      </ol>
+    </section>
+
+    <section class="card answers">
+      <div class="section-title"><span class="number">07</span><h2>Answer Key 答案区</h2></div>
+      <details>
+        <summary>点击查看答案 Click to reveal answers</summary>
+        <h3>Reading Comprehension</h3>
+        <ol>
+          <li>He wanted to ascertain whether the cave contained hidden treasure.</li>
+          <li>They believed anyone who entered the cave would disappear forever.</li>
+          <li>He was assailed by bats, then assessed the situation and found an ancient map.</li>
+          <li>He found an old asylum for travelers, not gold.</li>
+          <li>Fear and ignorance can block wisdom, but curiosity and courage can lead to discovery.</li>
+        </ol>
+        <h3>Vocabulary Practice</h3>
+        <ol>
+          <li>ascertain</li>
+          <li>assiduous</li>
+          <li>assuage</li>
+          <li>audacious</li>
+          <li>attributed</li>
+        </ol>
+      </details>
+    </section>
+
+    <section class="card teacher">
+      <div class="section-title"><span class="number">08</span><h2>老师提醒 Teacher's Tip</h2></div>
+      <p>这篇短文的重点不是背孤立单词，而是通过故事线记忆：Leo 从“听到谣言”到“进入洞穴”再到“发现真相”，词汇都围绕勇气、判断、调查和成长展开。</p>
+      <p>朗读时建议先听全文，再逐段跟读，最后用自己的话复述 Leo 的经历。</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>SAT Vocabulary Reading · Read_2 · GitHub Pages Ready</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
